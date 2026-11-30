@@ -1,0 +1,6 @@
+numpy
+pillow
+matplotlib
+scikit-learn
+mat73
+tensorflow
